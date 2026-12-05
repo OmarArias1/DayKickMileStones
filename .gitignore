@@ -1,0 +1,11 @@
+# Xcode user-specific settings
+xcuserdata/
+*.xcuserstate
+
+# Build artifacts
+DerivedData/
+build/
+.build/
+
+# macOS system files
+.DS_Store
