@@ -16,6 +16,7 @@ struct HabitListView : View {
             List(habits) { habit in
                 NavigationLink {
                     RemindersVeiw()
+                        .navigationTitle("Test Title")
                 } label: {
                     HStack {
                         VStack(alignment: .leading) {
@@ -38,7 +39,6 @@ struct HabitListView : View {
                 }
             }
         }
-        .navigationTitle("Your Habits")
     }
 }
 

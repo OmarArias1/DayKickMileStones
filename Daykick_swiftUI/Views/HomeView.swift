@@ -17,18 +17,24 @@ struct HomeView : View {
                 
                 DailySummaryCard()
                 
+               // MARK: - NAV LINK/BUTTON
                 NavigationLink {
                     HabitListView()
+                        .navigationTitle("Your Habits")
+                } label: {
+                    Text("View Habits")
+                        .frame(maxWidth: .infinity)
+                    
                 }
-                label: {
-                    Label("My Habits", systemImage: "gear")
-                }
+                .buttonStyle(.borderedProminent)
+                .controlSize(.large)
+                .padding()
+                // MARK: -
                 
                 Spacer()
                 
             }
             .frame(maxWidth: .infinity, alignment: .leading)
-            .border(.green)
             .padding()
             .navigationTitle("Daykick")
         }
@@ -42,12 +48,10 @@ private func DailySummaryCard() -> some View {
             .bold()
         Text("Best current streak: 14 days")
     }
-    .border(.blue)
     .frame(maxWidth: .infinity, alignment: .leading)
     .padding()
     .background(Color(.systemGray5))
     .clipShape(RoundedRectangle(cornerRadius: 10))
-//    .border(.purple)
 }
 
 #Preview {
