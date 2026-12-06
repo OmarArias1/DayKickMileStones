@@ -17,6 +17,13 @@ struct HomeView : View {
                 
                 DailySummaryCard()
                 
+                NavigationLink {
+                    HabitListView()
+                }
+                label: {
+                    Label("My Habits", systemImage: "gear")
+                }
+                
                 Spacer()
                 
             }

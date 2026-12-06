@@ -21,11 +21,6 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		3581DBC430C54E8D00D322B7 /* Stores */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Stores;
-			sourceTree = "<group>";
-		};
 		35E2657830C47D7300E3B8B7 /* Daykick_swiftUI */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -50,7 +45,6 @@
 			children = (
 				35E2657830C47D7300E3B8B7 /* Daykick_swiftUI */,
 				35E2657730C47D7300E3B8B7 /* Products */,
-				3581DBC430C54E8D00D322B7 /* Stores */,
 			);
 			sourceTree = "<group>";
 		};
@@ -76,7 +70,6 @@
 			buildRules = (
 			);
 			fileSystemSynchronizedGroups = (
-				3581DBC430C54E8D00D322B7 /* Stores */,
 				35E2657830C47D7300E3B8B7 /* Daykick_swiftUI */,
 			);
 			name = Daykick_swiftUI;

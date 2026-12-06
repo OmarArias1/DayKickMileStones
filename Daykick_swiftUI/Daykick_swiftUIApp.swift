@@ -6,15 +6,20 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct Daykick_swiftUIApp: App {
-    @State private var habitStore = HabitStore()
 
     var body: some Scene {
         WindowGroup {
             MainTabView()
-                .environment(habitStore)
+        }
+        // { ... } is the part the fills DB with hardcoded sample data ONCE, can delete later
+        .modelContainer(for: Habit.self) { result in
+            guard let container = try? result.get(),
+                  (try? container.mainContext.fetchCount(FetchDescriptor<Habit>())) == 0 else { return }
+            Habit.sampleData.forEach { container.mainContext.insert($0) }
         }
     }
 }

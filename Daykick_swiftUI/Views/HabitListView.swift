@@ -6,9 +6,42 @@
 //
 
 import SwiftUI
+import SwiftData
 
 struct HabitListView : View {
+    @Query private var habits: [Habit]
+    
     var body : some View {
-        Text("Habit List View")
+        NavigationStack {
+            List(habits) { habit in
+                NavigationLink {
+                    RemindersVeiw()
+                } label: {
+                    HStack {
+                        VStack(alignment: .leading) {
+                            Text(habit.name)
+                                .font(.headline)
+                            if !habit.details.isEmpty {
+                                Text(habit.details)
+                                    .font(.subheadline)
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+                        
+                        Spacer()
+                        
+                        Text("🔥 \(habit.CurrentStreak)")
+                            .font(.subheadline)
+                    }
+                    .padding()
+                    .border(.red)
+                }
+            }
+        }
+        .navigationTitle("Your Habits")
     }
+}
+
+#Preview {
+    HabitListView()
 }
