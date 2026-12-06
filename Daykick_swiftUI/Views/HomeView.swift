@@ -28,8 +28,20 @@ struct HomeView : View {
                 }
                 .buttonStyle(.borderedProminent)
                 .controlSize(.large)
-                .padding()
-                // MARK: -
+                .padding(.top, 25)
+                
+                // MARK: - NAV LINK/BUTTON
+                 NavigationLink {
+                     NewHabitView()
+                         .navigationTitle("New Habit")
+                 } label: {
+                     Text("New Habit")
+                         .frame(maxWidth: .infinity)
+                     
+                 }
+                 .buttonStyle(.borderedProminent)
+                 .controlSize(.large)
+                 // MARK: -
                 
                 Spacer()
                 

@@ -33,7 +33,8 @@ final class Habit {
     
 }
 
-// sample data can delete later, loaded in application entyr point first once on a clean build
+// sample data can delete later, loaded in application entyr point first once on a clean build with no
+// habit entries inside DB
 extension Habit {
     static var sampleData: [Habit] {
         [
