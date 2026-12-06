@@ -11,3 +11,7 @@ struct RemindersVeiw : View {
         Text("This is the reminders view")
     }
 }
+
+#Preview {
+    RemindersVeiw()
+}
