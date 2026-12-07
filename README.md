@@ -49,9 +49,9 @@ Taken in the iPhone 18 Pro simulator.
 |:---:|:---:|:---:|
 | <img src="Screenshots/Home.png" width="220" alt="Home screen"> | <img src="Screenshots/My Habits.png" width="220" alt="Habit List screen"> | <img src="Screenshots/HabitDetail.png" width="220" alt="Habit Detail screen"> |
 
-| Add/Edit Habit | History | Reminders |
+| Add Habit | History | Reminders |
 |:---:|:---:|:---:|
-| <img src="Screenshots/Edit:New Habit.png" width="220" alt="Add Habit screen"> | <img src="Screenshots/History.png" width="220" alt="History Screen"> | <img src="Screenshots/Reminders.png" width="220" alt="Reminders Screen"> |
+| <img src="Screenshots/New Habit.png" width="220" alt="Add Habit screen"> | <img src="Screenshots/History.png" width="220" alt="History Screen"> | <img src="Screenshots/Reminders.png" width="220" alt="Reminders Screen"> |
 
 ## Project Structure
 ```
