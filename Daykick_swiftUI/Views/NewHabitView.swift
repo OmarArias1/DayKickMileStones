@@ -18,12 +18,23 @@ struct NewHabitView: View {
     @State private var message = ""
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 30) {
+        VStack() {
             TextField("Habit name", text: $name)
                 .font(.title2)
-            TextField("Details (optional)", text: $details)
+                .padding()
+                .background(Color(.systemGray6))
+                .clipShape(RoundedRectangle(cornerRadius: 10))
+            
+            TextField("Details (optional)", text: $details, axis: .vertical)
+                .lineLimit(8)
+                .font(.title2)
+                .frame(maxWidth: .infinity)
+                .padding()
+                .padding(.bottom, 100)
+                .background(Color(.systemGray6))
+                .clipShape(RoundedRectangle(cornerRadius: 10))
 
-            Button("Save Habit") {
+            Button() {
                 // Create the habit and save it to the database
                 context.insert(Habit(name: name, details: details))
 
@@ -31,6 +42,13 @@ struct NewHabitView: View {
                 message = "Saved \(name)!"
                 name = ""
                 details = ""
+            } label: {
+                Text("Save Habit")
+                    .font(.headline)
+                    .frame(maxWidth: .infinity)
+                    .padding()
+                    .background(Color(.systemGray6))
+                    .clipShape(RoundedRectangle(cornerRadius: 10))
             }
             .disabled(name.isEmpty)   // can't save a habit with no name
 
