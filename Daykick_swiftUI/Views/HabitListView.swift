@@ -36,10 +36,16 @@ struct HabitListView : View {
                     .padding()
                 }
             }
+            .navigationTitle("Your Habits")
         }
     }
 }
 
 #Preview {
-    HabitListView()
+    let config = ModelConfiguration(isStoredInMemoryOnly: true)
+    let container = try! ModelContainer(for: Habit.self, configurations: config)
+    Habit.sampleData.forEach { container.mainContext.insert($0) }
+
+    return HabitListView()
+        .modelContainer(container)
 }

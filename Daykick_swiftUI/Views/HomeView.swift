@@ -20,7 +20,6 @@ struct HomeView : View {
                // MARK: - NAV LINK/BUTTON
                 NavigationLink {
                     HabitListView()
-                        .navigationTitle("Your Habits")
                 } label: {
                     Text("View Habits")
                         .frame(maxWidth: .infinity)
@@ -33,7 +32,6 @@ struct HomeView : View {
                 // MARK: - NAV LINK/BUTTON
                  NavigationLink {
                      NewHabitView()
-                         .navigationTitle("New Habit")
                  } label: {
                      Text("New Habit")
                          .frame(maxWidth: .infinity)
