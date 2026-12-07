@@ -74,17 +74,6 @@ struct HistoryView: View {
 }
 
 #Preview {
-    // Temporary database just for the preview
-    let container = try! ModelContainer(for: Habit.self,
-                                        configurations: ModelConfiguration(isStoredInMemoryOnly: true))
-
-    // Fill it with Omar's sample habits
-    let habits = Habit.sampleData
-    habits[1].CurrentStreak = 7    // preview only: shows the cat celebration
-    for habit in habits {
-        container.mainContext.insert(habit)
-    }
-
-    return HistoryView()
-        .modelContainer(container)
+    HistoryView()
+        .modelContainer(.preview)
 }

@@ -63,8 +63,5 @@ struct NewHabitView: View {
 }
 
 #Preview {
-    NavigationStack {
-        NewHabitView()
-    }
-    .modelContainer(for: Habit.self, inMemory: true)
+    NewHabitView()
 }

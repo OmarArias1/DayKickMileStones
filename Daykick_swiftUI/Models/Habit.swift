@@ -77,3 +77,16 @@ extension Habit {
         ]
     }
 }
+
+// Delte later, this is temp. just for previews not acutal application logic
+extension ModelContainer {
+    @MainActor
+    static var preview: ModelContainer {
+        let container = try! ModelContainer(
+            for: Habit.self,
+            configurations: ModelConfiguration(isStoredInMemoryOnly: true)
+        )
+        Habit.sampleData.forEach { container.mainContext.insert($0) }
+        return container
+    }
+}
